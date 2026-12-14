@@ -500,6 +500,86 @@
     "page": "https://illos.dev/library/isometric/ci-pipeline"
   },
   {
+    "name": "Activity ridgeline",
+    "theme": "isometric",
+    "subject": "activity-ridgeline",
+    "summary": "three people's hours for the week draw on as profiles, and a pin marks the peak.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/activity-ridgeline.svg",
+    "page": "https://illos.dev/library/isometric/activity-ridgeline"
+  },
+  {
+    "name": "Project bars",
+    "theme": "isometric",
+    "subject": "project-bars",
+    "summary": "three projects sink into the plate and rise again, each block as tall as its hours.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/project-bars.svg",
+    "page": "https://illos.dev/library/isometric/project-bars"
+  },
+  {
+    "name": "Task stacks",
+    "theme": "isometric",
+    "subject": "task-stacks",
+    "summary": "a task leaves the stack in progress, crosses over and lands on the completed stack.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/task-stacks.svg",
+    "page": "https://illos.dev/library/isometric/task-stacks"
+  },
+  {
+    "name": "Storage gauge",
+    "theme": "isometric",
+    "subject": "storage-gauge",
+    "summary": "the level drops, two uploads fill it again, and the slider on the ruler follows.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/storage-gauge.svg",
+    "page": "https://illos.dev/library/isometric/storage-gauge"
+  },
+  {
+    "name": "Credit block",
+    "theme": "isometric",
+    "subject": "credit-block",
+    "summary": "three pieces land on the block, and the credits used rise from 300 to 562.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/credit-block.svg",
+    "page": "https://illos.dev/library/isometric/credit-block"
+  },
+  {
+    "name": "Record drawers",
+    "theme": "isometric",
+    "subject": "record-drawers",
+    "summary": "a query runs, and the orders drawer slides shut and opens again with the rows.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/record-drawers.svg",
+    "page": "https://illos.dev/library/isometric/record-drawers"
+  },
+  {
+    "name": "Agent seats",
+    "theme": "isometric",
+    "subject": "agent-seats",
+    "summary": "a new agent comes down onto the fourth of five seats.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/agent-seats.svg",
+    "page": "https://illos.dev/library/isometric/agent-seats"
+  },
+  {
+    "name": "Memory grid",
+    "theme": "isometric",
+    "subject": "memory-grid",
+    "summary": "three more blocks land on the grid, and ten of the twelve seats are filled.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/memory-grid.svg",
+    "page": "https://illos.dev/library/isometric/memory-grid"
+  },
+  {
     "name": "API key copy",
     "theme": "interface",
     "subject": "api-key-copy",
@@ -648,5 +728,145 @@
     "size": "spot",
     "file": "svg/interface/usage-meter.svg",
     "page": "https://illos.dev/library/interface/usage-meter"
+  },
+  {
+    "name": "Start a free trial",
+    "theme": "interface",
+    "subject": "free-trial",
+    "summary": "each tick of the clock fills the next day of a seven-day trial.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/free-trial.svg",
+    "page": "https://illos.dev/library/interface/free-trial"
+  },
+  {
+    "name": "Add your first website",
+    "theme": "interface",
+    "subject": "first-website",
+    "summary": "a domain is typed in, Add is clicked, and the site joins the list.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/first-website.svg",
+    "page": "https://illos.dev/library/interface/first-website"
+  },
+  {
+    "name": "AI crawler tracking",
+    "theme": "interface",
+    "subject": "ai-crawler-tracking",
+    "summary": "an AI crawler fetches a page, and the visit lands in the log.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/ai-crawler-tracking.svg",
+    "page": "https://illos.dev/library/interface/ai-crawler-tracking"
+  },
+  {
+    "name": "No assistants connected",
+    "theme": "interface",
+    "subject": "no-assistants",
+    "summary": "a URL is pasted into an AI tool, and the assistant connects.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-assistants.svg",
+    "page": "https://illos.dev/library/interface/no-assistants"
+  },
+  {
+    "name": "No API keys",
+    "theme": "interface",
+    "subject": "no-api-keys",
+    "summary": "a new API key is added and copied with one click.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-api-keys.svg",
+    "page": "https://illos.dev/library/interface/no-api-keys"
+  },
+  {
+    "name": "No search results",
+    "theme": "interface",
+    "subject": "no-search-results",
+    "summary": "a search narrows piece by piece until nothing is left.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-search-results.svg",
+    "page": "https://illos.dev/library/interface/no-search-results"
+  },
+  {
+    "name": "Report unavailable",
+    "theme": "interface",
+    "subject": "report-unavailable",
+    "summary": "the linked report is missing, so another one is picked instead.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/report-unavailable.svg",
+    "page": "https://illos.dev/library/interface/report-unavailable"
+  },
+  {
+    "name": "Error loading page",
+    "theme": "interface",
+    "subject": "error-loading-page",
+    "summary": "the page tries to load again, fails, and points to refresh.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/error-loading-page.svg",
+    "page": "https://illos.dev/library/interface/error-loading-page"
+  },
+  {
+    "name": "Page not found",
+    "theme": "interface",
+    "subject": "page-not-found",
+    "summary": "on a 404 page, home leads out, and back returns to the missing page.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/page-not-found.svg",
+    "page": "https://illos.dev/library/interface/page-not-found"
+  },
+  {
+    "name": "Choose a plan",
+    "theme": "interface",
+    "subject": "choose-plan",
+    "summary": "a click picks a plan, and the ring moves to it.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/choose-plan.svg",
+    "page": "https://illos.dev/library/interface/choose-plan"
+  },
+  {
+    "name": "No live visitors",
+    "theme": "interface",
+    "subject": "no-live-visitors",
+    "summary": "a visitor arrives, the live dot pulses, and they join the list.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-live-visitors.svg",
+    "page": "https://illos.dev/library/interface/no-live-visitors"
+  },
+  {
+    "name": "First funnel",
+    "theme": "interface",
+    "subject": "first-funnel",
+    "summary": "a visitor walks the path, and each step's bar fills a little shorter.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/first-funnel.svg",
+    "page": "https://illos.dev/library/interface/first-funnel"
+  },
+  {
+    "name": "First goal",
+    "theme": "interface",
+    "subject": "first-goal",
+    "summary": "a goal switches what it measures, and its stats refresh.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/first-goal.svg",
+    "page": "https://illos.dev/library/interface/first-goal"
+  },
+  {
+    "name": "Revenue not set up",
+    "theme": "interface",
+    "subject": "revenue-setup",
+    "summary": "a refund and a purchase move a page's share of revenue down and back up.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/revenue-setup.svg",
+    "page": "https://illos.dev/library/interface/revenue-setup"
   }
 ]

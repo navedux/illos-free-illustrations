@@ -1,11 +1,11 @@
 ---
 name: illos-free-illustrations
-description: Pick and place one of the 65 free animated Illos SVG illustrations on a product site or docs page. Use when a page needs a picture for a technical idea, like a queue, cache, rate limit, deploy, search, monitoring or an AI concept, and the project has no illustration of its own for it.
+description: Pick and place one of the 87 free animated Illos SVG illustrations on a product site or docs page. Use when a page needs a picture for a technical idea, like a queue, cache, rate limit, deploy, search, monitoring or an AI concept, and the project has no illustration of its own for it.
 ---
 
 # Free Illos illustrations
 
-65 animated SVG illustrations for product sites, in four themes. Free for personal and commercial use with no credit (https://illos.dev/license). Previews: https://illos.dev/library/free
+87 animated SVG illustrations for product sites, in four themes. Free for personal and commercial use with no credit (https://illos.dev/license). Previews: https://illos.dev/library/free
 
 ## Pick one
 
@@ -22,7 +22,7 @@ description: Pick and place one of the 65 free animated Illos SVG illustrations 
 - Keep the file as it is. It already handles light and dark and reduced motion.
 - Give it room: about half the width of a two-column feature row, or full width above a docs section. Don't put it inside a small card or next to icons.
 
-## The 65
+## The 87
 
 - `svg/shader/vector-search.svg`: **Vector search** (Shader). A query lands among your vectors, and the nearest cluster lights up with its score.
 - `svg/shader/rate-limit.svg`: **Rate limiting** (Shader). Traffic runs under the limit, and the burst above it is refused.
@@ -74,6 +74,14 @@ description: Pick and place one of the 65 free animated Illos SVG illustrations 
 - `svg/isometric/containers.svg`: **Containers** (Isometric). The crane lowers a new container into the host, and its light comes on as it runs.
 - `svg/isometric/api-gateway.svg`: **API gateway** (Isometric). Each request is checked at the gateway and turned toward the service it belongs to.
 - `svg/isometric/ci-pipeline.svg`: **CI pipeline** (Isometric). A commit rides through build, test and ship, and each check lights as it passes.
+- `svg/isometric/activity-ridgeline.svg`: **Activity ridgeline** (Isometric). Three people's hours for the week draw on as profiles, and a pin marks the peak.
+- `svg/isometric/project-bars.svg`: **Project bars** (Isometric). Three projects sink into the plate and rise again, each block as tall as its hours.
+- `svg/isometric/task-stacks.svg`: **Task stacks** (Isometric). A task leaves the stack in progress, crosses over and lands on the completed stack.
+- `svg/isometric/storage-gauge.svg`: **Storage gauge** (Isometric). The level drops, two uploads fill it again, and the slider on the ruler follows.
+- `svg/isometric/credit-block.svg`: **Credit block** (Isometric). Three pieces land on the block, and the credits used rise from 300 to 562.
+- `svg/isometric/record-drawers.svg`: **Record drawers** (Isometric). A query runs, and the orders drawer slides shut and opens again with the rows.
+- `svg/isometric/agent-seats.svg`: **Agent seats** (Isometric). A new agent comes down onto the fourth of five seats.
+- `svg/isometric/memory-grid.svg`: **Memory grid** (Isometric). Three more blocks land on the grid, and ten of the twelve seats are filled.
 - `svg/interface/api-key-copy.svg`: **API key copy** (Interface). One click copies the secret key, and the button confirms it.
 - `svg/interface/appearance-theme.svg`: **Appearance** (Interface). A click switches the theme, and the preview follows.
 - `svg/interface/calendar-booking.svg`: **Calendar booking** (Interface). A visitor picks a time, and the call is booked on the spot.
@@ -89,6 +97,20 @@ description: Pick and place one of the 65 free animated Illos SVG illustrations 
 - `svg/interface/task-board.svg`: **Task board** (Interface). A task moves to Done, and both columns count it.
 - `svg/interface/team-invite.svg`: **Team invite** (Interface). Type an address, press Invite, and the invite joins the team list.
 - `svg/interface/usage-meter.svg`: **Usage meter** (Interface). The meter shows how much of the month's API calls are used.
+- `svg/interface/free-trial.svg`: **Start a free trial** (Interface). Each tick of the clock fills the next day of a seven-day trial.
+- `svg/interface/first-website.svg`: **Add your first website** (Interface). A domain is typed in, Add is clicked, and the site joins the list.
+- `svg/interface/ai-crawler-tracking.svg`: **AI crawler tracking** (Interface). An AI crawler fetches a page, and the visit lands in the log.
+- `svg/interface/no-assistants.svg`: **No assistants connected** (Interface). A URL is pasted into an AI tool, and the assistant connects.
+- `svg/interface/no-api-keys.svg`: **No API keys** (Interface). A new API key is added and copied with one click.
+- `svg/interface/no-search-results.svg`: **No search results** (Interface). A search narrows piece by piece until nothing is left.
+- `svg/interface/report-unavailable.svg`: **Report unavailable** (Interface). The linked report is missing, so another one is picked instead.
+- `svg/interface/error-loading-page.svg`: **Error loading page** (Interface). The page tries to load again, fails, and points to refresh.
+- `svg/interface/page-not-found.svg`: **Page not found** (Interface). On a 404 page, home leads out, and back returns to the missing page.
+- `svg/interface/choose-plan.svg`: **Choose a plan** (Interface). A click picks a plan, and the ring moves to it.
+- `svg/interface/no-live-visitors.svg`: **No live visitors** (Interface). A visitor arrives, the live dot pulses, and they join the list.
+- `svg/interface/first-funnel.svg`: **First funnel** (Interface). A visitor walks the path, and each step's bar fills a little shorter.
+- `svg/interface/first-goal.svg`: **First goal** (Interface). A goal switches what it measures, and its stats refresh.
+- `svg/interface/revenue-setup.svg`: **Revenue not set up** (Interface). A refund and a purchase move a page's share of revenue down and back up.
 
 ## When nothing fits
 
