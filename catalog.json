@@ -170,6 +170,46 @@
     "page": "https://illos.dev/library/shader/tool-calls"
   },
   {
+    "name": "Chart builder",
+    "theme": "shader",
+    "subject": "chart-builder",
+    "summary": "six rows of numbers ride to an axis, each grows into a column, and the tallest is named.",
+    "theme_name": "Shader",
+    "size": "spot",
+    "file": "svg/shader/chart-builder.svg",
+    "page": "https://illos.dev/library/shader/chart-builder"
+  },
+  {
+    "name": "A/B test",
+    "theme": "shader",
+    "subject": "ab-test",
+    "summary": "visitors split between two pages, sign-ups are counted, and the winner gets everyone.",
+    "theme_name": "Shader",
+    "size": "spot",
+    "file": "svg/shader/ab-test.svg",
+    "page": "https://illos.dev/library/shader/ab-test"
+  },
+  {
+    "name": "Currency exchange",
+    "theme": "shader",
+    "subject": "currency-exchange",
+    "summary": "coins go in as one money and come out as another, at the rate of that moment.",
+    "theme_name": "Shader",
+    "size": "spot",
+    "file": "svg/shader/currency-exchange.svg",
+    "page": "https://illos.dev/library/shader/currency-exchange"
+  },
+  {
+    "name": "Payment retry",
+    "theme": "shader",
+    "subject": "payment-retry",
+    "summary": "a payment is turned away, waits three days, and goes through on the second try.",
+    "theme_name": "Shader",
+    "size": "spot",
+    "file": "svg/shader/payment-retry.svg",
+    "page": "https://illos.dev/library/shader/payment-retry"
+  },
+  {
     "name": "Edge network",
     "theme": "hud",
     "subject": "edge",
@@ -243,7 +283,7 @@
     "name": "Latency heatmap",
     "theme": "hud",
     "subject": "latency-heatmap",
-    "summary": "cells warm where requests are slow, and the hottest route is flagged with its p99.",
+    "summary": "blocks rise where requests are slow, and the slowest route is flagged with its p99.",
     "theme_name": "HUD",
     "size": "spot",
     "file": "svg/hud/latency-heatmap.svg",
@@ -580,24 +620,154 @@
     "page": "https://illos.dev/library/isometric/memory-grid"
   },
   {
-    "name": "API key copy",
-    "theme": "interface",
-    "subject": "api-key-copy",
-    "summary": "one click copies the secret key, and the button confirms it.",
-    "theme_name": "Interface",
+    "name": "Task split",
+    "theme": "isometric",
+    "subject": "task-split",
+    "summary": "one task comes apart into three, and each part goes up its own track to its own agent.",
+    "theme_name": "Isometric",
     "size": "spot",
-    "file": "svg/interface/api-key-copy.svg",
-    "page": "https://illos.dev/library/interface/api-key-copy"
+    "file": "svg/isometric/task-split.svg",
+    "page": "https://illos.dev/library/isometric/task-split"
   },
   {
-    "name": "Appearance",
-    "theme": "interface",
-    "subject": "appearance-theme",
-    "summary": "a click switches the theme, and the preview follows.",
-    "theme_name": "Interface",
+    "name": "Tool dock",
+    "theme": "isometric",
+    "subject": "tool-dock",
+    "summary": "a fourth tool slides into the agent's dock, and its line lights up.",
+    "theme_name": "Isometric",
     "size": "spot",
-    "file": "svg/interface/appearance-theme.svg",
-    "page": "https://illos.dev/library/interface/appearance-theme"
+    "file": "svg/isometric/tool-dock.svg",
+    "page": "https://illos.dev/library/isometric/tool-dock"
+  },
+  {
+    "name": "Pharmacy refill",
+    "theme": "isometric",
+    "subject": "pharmacy-refill",
+    "summary": "a bottle fills with pills, gets its cap and rides out to the counter.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/pharmacy-refill.svg",
+    "page": "https://illos.dev/library/isometric/pharmacy-refill"
+  },
+  {
+    "name": "Vaccine cold box",
+    "theme": "isometric",
+    "subject": "vaccine-cold-box",
+    "summary": "ice packs and a tray of vials go into a cooler, and its reading drops into range.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/vaccine-cold-box.svg",
+    "page": "https://illos.dev/library/isometric/vaccine-cold-box"
+  },
+  {
+    "name": "Card to contact",
+    "theme": "isometric",
+    "subject": "card-to-contact",
+    "summary": "a business card is scanned and the contact on the screen fills in line by line.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/card-to-contact.svg",
+    "page": "https://illos.dev/library/isometric/card-to-contact"
+  },
+  {
+    "name": "Lead score",
+    "theme": "isometric",
+    "subject": "lead-score",
+    "summary": "three leads ride up their own scale, and the one that reaches the top lights its lamp.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/lead-score.svg",
+    "page": "https://illos.dev/library/isometric/lead-score"
+  },
+  {
+    "name": "Agent desk",
+    "theme": "isometric",
+    "subject": "agent-desk",
+    "summary": "an agent reads a file, searches, runs a tool, then prints the answer.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/agent-desk.svg",
+    "page": "https://illos.dev/library/isometric/agent-desk"
+  },
+  {
+    "name": "Clinic",
+    "theme": "isometric",
+    "subject": "clinic",
+    "summary": "the clock runs to opening time, the windows light, and the doors slide open.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/clinic.svg",
+    "page": "https://illos.dev/library/isometric/clinic"
+  },
+  {
+    "name": "Follow-up desk",
+    "theme": "isometric",
+    "subject": "follow-up-desk",
+    "summary": "a call and a letter get done, each leaves a slip, and coffee is next.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/follow-up-desk.svg",
+    "page": "https://illos.dev/library/isometric/follow-up-desk"
+  },
+  {
+    "name": "Lead sorter",
+    "theme": "isometric",
+    "subject": "lead-sorter",
+    "summary": "new contacts ride along a rail and slide into the right person's tray.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/lead-sorter.svg",
+    "page": "https://illos.dev/library/isometric/lead-sorter"
+  },
+  {
+    "name": "Pill organizer",
+    "theme": "isometric",
+    "subject": "pill-organizer",
+    "summary": "today's lid opens, its pills are taken, and the box moves on to the next dose.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/pill-organizer.svg",
+    "page": "https://illos.dev/library/isometric/pill-organizer"
+  },
+  {
+    "name": "Prompt machine",
+    "theme": "isometric",
+    "subject": "prompt-machine",
+    "summary": "a page is written, goes into the model, and comes back with the answer on it.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/prompt-machine.svg",
+    "page": "https://illos.dev/library/isometric/prompt-machine"
+  },
+  {
+    "name": "High striker",
+    "theme": "isometric",
+    "subject": "high-striker",
+    "summary": "the mallet comes down, the puck shoots past five lamps, and the bell rings.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/high-striker.svg",
+    "page": "https://illos.dev/library/isometric/high-striker"
+  },
+  {
+    "name": "Help shelf",
+    "theme": "isometric",
+    "subject": "help-shelf",
+    "summary": "a new search sends the books back, and the best match comes out furthest.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/help-shelf.svg",
+    "page": "https://illos.dev/library/isometric/help-shelf"
+  },
+  {
+    "name": "Sand timers",
+    "theme": "isometric",
+    "subject": "sand-timers",
+    "summary": "one question is answered, and the sand runs on for the other two.",
+    "theme_name": "Isometric",
+    "size": "spot",
+    "file": "svg/isometric/sand-timers.svg",
+    "page": "https://illos.dev/library/isometric/sand-timers"
   },
   {
     "name": "Calendar booking",
@@ -610,66 +780,6 @@
     "page": "https://illos.dev/library/interface/calendar-booking"
   },
   {
-    "name": "Command menu",
-    "theme": "interface",
-    "subject": "command-menu",
-    "summary": "type three letters and the right command is ready for Enter.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/command-menu.svg",
-    "page": "https://illos.dev/library/interface/command-menu"
-  },
-  {
-    "name": "Comment mention",
-    "theme": "interface",
-    "subject": "comment-mention",
-    "summary": "a teammate is mentioned, and the comment lands in the thread.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/comment-mention.svg",
-    "page": "https://illos.dev/library/interface/comment-mention"
-  },
-  {
-    "name": "Feature flag",
-    "theme": "interface",
-    "subject": "feature-flag",
-    "summary": "a new feature goes out to half the users, saved with one click.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/feature-flag.svg",
-    "page": "https://illos.dev/library/interface/feature-flag"
-  },
-  {
-    "name": "Invoice reminder",
-    "theme": "interface",
-    "subject": "invoice-reminder",
-    "summary": "an overdue invoice gets a reminder in one click.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/invoice-reminder.svg",
-    "page": "https://illos.dev/library/interface/invoice-reminder"
-  },
-  {
-    "name": "Notification inbox",
-    "theme": "interface",
-    "subject": "notification-inbox",
-    "summary": "two unread updates clear with a single click.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/notification-inbox.svg",
-    "page": "https://illos.dev/library/interface/notification-inbox"
-  },
-  {
-    "name": "Requests chart",
-    "theme": "interface",
-    "subject": "requests-chart",
-    "summary": "pick a day on the chart to see its request count.",
-    "theme_name": "Interface",
-    "size": "spot",
-    "file": "svg/interface/requests-chart.svg",
-    "page": "https://illos.dev/library/interface/requests-chart"
-  },
-  {
     "name": "Role permissions",
     "theme": "interface",
     "subject": "role-permissions",
@@ -680,14 +790,14 @@
     "page": "https://illos.dev/library/interface/role-permissions"
   },
   {
-    "name": "Search filters",
+    "name": "API key copy",
     "theme": "interface",
-    "subject": "search-filters",
-    "summary": "one filter narrows the results to the docs you need.",
+    "subject": "api-key-copy",
+    "summary": "one click copies the secret key, and the button confirms it.",
     "theme_name": "Interface",
     "size": "spot",
-    "file": "svg/interface/search-filters.svg",
-    "page": "https://illos.dev/library/interface/search-filters"
+    "file": "svg/interface/api-key-copy.svg",
+    "page": "https://illos.dev/library/interface/api-key-copy"
   },
   {
     "name": "Settings toggle",
@@ -700,14 +810,34 @@
     "page": "https://illos.dev/library/interface/settings-toggle"
   },
   {
-    "name": "Task board",
+    "name": "Invoice reminder",
     "theme": "interface",
-    "subject": "task-board",
-    "summary": "a task moves to Done, and both columns count it.",
+    "subject": "invoice-reminder",
+    "summary": "an overdue invoice gets a reminder in one click.",
     "theme_name": "Interface",
     "size": "spot",
-    "file": "svg/interface/task-board.svg",
-    "page": "https://illos.dev/library/interface/task-board"
+    "file": "svg/interface/invoice-reminder.svg",
+    "page": "https://illos.dev/library/interface/invoice-reminder"
+  },
+  {
+    "name": "Search filters",
+    "theme": "interface",
+    "subject": "search-filters",
+    "summary": "one filter narrows the results to the docs you need.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/search-filters.svg",
+    "page": "https://illos.dev/library/interface/search-filters"
+  },
+  {
+    "name": "Requests chart",
+    "theme": "interface",
+    "subject": "requests-chart",
+    "summary": "pick a day on the chart to see its request count.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/requests-chart.svg",
+    "page": "https://illos.dev/library/interface/requests-chart"
   },
   {
     "name": "Team invite",
@@ -720,6 +850,16 @@
     "page": "https://illos.dev/library/interface/team-invite"
   },
   {
+    "name": "Command menu",
+    "theme": "interface",
+    "subject": "command-menu",
+    "summary": "type three letters and the right command is ready for Enter.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/command-menu.svg",
+    "page": "https://illos.dev/library/interface/command-menu"
+  },
+  {
     "name": "Usage meter",
     "theme": "interface",
     "subject": "usage-meter",
@@ -728,6 +868,56 @@
     "size": "spot",
     "file": "svg/interface/usage-meter.svg",
     "page": "https://illos.dev/library/interface/usage-meter"
+  },
+  {
+    "name": "Notification inbox",
+    "theme": "interface",
+    "subject": "notification-inbox",
+    "summary": "two unread updates clear with a single click.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/notification-inbox.svg",
+    "page": "https://illos.dev/library/interface/notification-inbox"
+  },
+  {
+    "name": "Comment mention",
+    "theme": "interface",
+    "subject": "comment-mention",
+    "summary": "a teammate is mentioned, and the comment lands in the thread.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/comment-mention.svg",
+    "page": "https://illos.dev/library/interface/comment-mention"
+  },
+  {
+    "name": "Task board",
+    "theme": "interface",
+    "subject": "task-board",
+    "summary": "a task moves to Done, and both columns count it.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/task-board.svg",
+    "page": "https://illos.dev/library/interface/task-board"
+  },
+  {
+    "name": "Feature flag",
+    "theme": "interface",
+    "subject": "feature-flag",
+    "summary": "a new feature goes out to half the users, saved with one click.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/feature-flag.svg",
+    "page": "https://illos.dev/library/interface/feature-flag"
+  },
+  {
+    "name": "Appearance",
+    "theme": "interface",
+    "subject": "appearance-theme",
+    "summary": "a click switches the theme, and the preview follows.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/appearance-theme.svg",
+    "page": "https://illos.dev/library/interface/appearance-theme"
   },
   {
     "name": "Start a free trial",
@@ -868,5 +1058,85 @@
     "size": "spot",
     "file": "svg/interface/revenue-setup.svg",
     "page": "https://illos.dev/library/interface/revenue-setup"
+  },
+  {
+    "name": "No notifications",
+    "theme": "interface",
+    "subject": "no-notifications",
+    "summary": "a notification rings the bell, is read, and the badge is back at zero.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-notifications.svg",
+    "page": "https://illos.dev/library/interface/no-notifications"
+  },
+  {
+    "name": "No files yet",
+    "theme": "interface",
+    "subject": "no-files",
+    "summary": "a folder opens on the dashed outline of a first file, with a plus in it.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-files.svg",
+    "page": "https://illos.dev/library/interface/no-files"
+  },
+  {
+    "name": "Empty inbox",
+    "theme": "interface",
+    "subject": "empty-inbox",
+    "summary": "a letter lands in the tray, is dealt with, and the tick comes back.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/empty-inbox.svg",
+    "page": "https://illos.dev/library/interface/empty-inbox"
+  },
+  {
+    "name": "No messages yet",
+    "theme": "interface",
+    "subject": "no-messages",
+    "summary": "a word runs along the string between two tin cans, and no answer comes.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-messages.svg",
+    "page": "https://illos.dev/library/interface/no-messages"
+  },
+  {
+    "name": "All tasks done",
+    "theme": "interface",
+    "subject": "all-tasks-done",
+    "summary": "three lines on a clipboard are ticked one by one until all are done.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/all-tasks-done.svg",
+    "page": "https://illos.dev/library/interface/all-tasks-done"
+  },
+  {
+    "name": "No data yet",
+    "theme": "interface",
+    "subject": "no-data-yet",
+    "summary": "a live dot runs along an empty chart, and each outline hops as it passes.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/no-data-yet.svg",
+    "page": "https://illos.dev/library/interface/no-data-yet"
+  },
+  {
+    "name": "Nothing scheduled",
+    "theme": "interface",
+    "subject": "nothing-scheduled",
+    "summary": "a calendar page turns to an empty month, and today lands on it.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/nothing-scheduled.svg",
+    "page": "https://illos.dev/library/interface/nothing-scheduled"
+  },
+  {
+    "name": "Trash is empty",
+    "theme": "interface",
+    "subject": "empty-trash",
+    "summary": "the lid of a bin swings open, only dust comes up, and it drops shut.",
+    "theme_name": "Interface",
+    "size": "spot",
+    "file": "svg/interface/empty-trash.svg",
+    "page": "https://illos.dev/library/interface/empty-trash"
   }
 ]
